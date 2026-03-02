@@ -1,0 +1,1 @@
+# SEKURO18_Tionaldo-Daffa-Pradipta_13225095
